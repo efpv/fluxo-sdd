@@ -32,19 +32,34 @@ Este repositório usa três agentes principais para o fluxo SDD:
 
 ## Como instalar
 
-### Requisitos
+### Pré-requisitos
 
-- Windows
-- VS Code instalado
-- extensão GitHub Copilot ou Copilot Chat instalada
+- Baixar o arquivo ZIP do repositório.
+- Descompactar o conteúdo em uma pasta local (por exemplo: `Downloads/fluxo-sdd`).
+- Instalar a extensão GitHub Copilot Chat no VS Code.
 
-### Passos de instalação
+### Execução
 
-1. Abra este repositório no VS Code.
-2. Execute o arquivo `.github/sdd/setup-sdd-prompts.bat` a partir da raiz do repositório, ou execute-o diretamente dentro da pasta `.github/sdd`.
-  - O script agora busca recursivamente por arquivos `*.prompt.md` a partir do diretório do script, então pode ser executado mesmo que o repositório tenha sido movido um nível.
-3. Reinicie o VS Code ou recarregue a janela com `Developer: Reload Window`.
-4. Abra o Copilot Chat e digite `/` para ver os comandos disponíveis.
+1. Abra o VS Code.
+2. Selecione a pasta raiz `fluxo-sdd` como workspace.
+3. Copie a pasta `.github` do conteúdo descompactado para a raiz do projeto onde você deseja usar o fluxo.
+   - Se estiver usando este repositório diretamente, mantenha a pasta `.github` na raiz do projeto.
+   - Se estiver usando em outro projeto, cole a pasta `.github` dentro da raiz desse projeto antes de continuar.
+4. Execute o script `setup-sdd-prompts.bat` localizado na raiz do projeto.
+5. Localize e abra o arquivo `sdd-agents-md.prompt.md`.
+6. Use o Copilot Chat para rodar o prompt (digite `/` para listar comandos).
+
+### Observações
+
+- O Copilot deve estar ativo e configurado para aceitar prompts personalizados.
+- Caso os comandos não apareçam, recarregue a janela do VS Code com `Developer: Reload Window`.
+- Se necessário, reinstale a extensão GitHub Copilot/Chat.
+
+### Saída esperada
+
+- Prompts carregados e prontos para uso diretamente na pasta original do projeto.
+- Confirmação de que o Copilot reconhece e executa os comandos definidos.
+- Ambiente configurado corretamente após rodar o `setup-sdd-prompts.bat`.
 
 ### O que o script faz
 
