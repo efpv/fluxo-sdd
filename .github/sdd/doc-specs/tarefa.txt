@@ -1,0 +1,1 @@
+Crie uma página em html com o texto 'Hello Word' informando que essa pasta foi desenvolvida por agentes de ai.
